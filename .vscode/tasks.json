@@ -1,0 +1,7 @@
+{
+ "version":"2.0.0",
+ "tasks":[
+  {"label":"准备依赖","type":"shell","command":"npm ci","problemMatcher":[]},
+  {"label":"启动冬夜来信","dependsOn":"准备依赖","type":"npm","script":"dev","group":{"kind":"build","isDefault":true},"problemMatcher":[]}
+ ]
+}

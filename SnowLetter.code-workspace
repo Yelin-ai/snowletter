@@ -1,0 +1,4 @@
+{
+  "folders": [{"name": "冬夜来信", "path": "."}],
+  "settings": {"workbench.startupEditor": "readme", "files.exclude":{"node_modules":true,"dist":true}}
+}
