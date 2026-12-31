@@ -12,15 +12,15 @@ import {
 
 const GREETING_STORAGE_KEY = 'galaxy_tree_greeting';
 const BLESSING_STORAGE_KEY = 'galaxy_tree_blessing';
-const DEFAULT_GREETING = 'For You';
+const DEFAULT_GREETING = '2027 · For You';
 
 const DEFAULT_BLESSING = {
   to: 'TO: 亲爱的你',
   lines: [
-    '今夜，雪落得很轻。',
-    '我把想说的话挂上树梢，',
-    '等你走近，就一盏盏亮起来。',
-    '明年，也想和你一起看雪。',
+    '跨年夜，星河为你亮起。',
+    '把这一年的想念挂上树梢，',
+    '等倒计时结束，烟花替我说：',
+    '2027，愿你所愿皆成真。',
   ],
 };
 
@@ -201,7 +201,7 @@ export class Controls {
   }
 
   _getBlessingChars(blessing = this.blessing) {
-    const text = [blessing?.to, ...(blessing?.lines || []), blessing?.sender, blessing?.fireworkText || '圣诞快乐']
+    const text = [blessing?.to, ...(blessing?.lines || []), blessing?.sender, blessing?.fireworkText || '新年快乐']
       .join('').replace(/\s+/g, '');
     return Array.from(new Set(text));
   }
