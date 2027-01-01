@@ -5,6 +5,33 @@
  */
 
 export const THEMES = {
+  newYearGold: {
+    id: 'newYearGold',
+    name: '新年金红',
+    swatch: 'linear-gradient(135deg, #ffd98a 0%, #e5484d 100%)',
+    accent: '#ffd98a',
+    accentSoft: 'rgba(255, 217, 138, 0.24)',
+    palette: [
+      [3.10, 2.25, 0.95], // 0: 鎏金主光
+      [2.85, 0.85, 0.75], // 1: 新年绯红
+      [3.35, 3.05, 2.55], // 2: 暖白高光
+      [1.55, 0.45, 0.55], // 3: 深红内体积
+      [3.85, 2.75, 1.25], // 4: 烟花金芒
+    ],
+    starBody: [3.85, 2.55, 0.85],
+    starCore: [10.0, 9.0, 6.8],
+    skyBase: [0.010, 0.004, 0.008],
+    skyGlow: [0.030, 0.008, 0.010],
+    floorHaze: [0.045, 0.018, 0.014],
+    ribbonColor: [3.15, 2.35, 1.35],
+    textColor: '#fff3d6',
+    textShadow: '0 1px 2px #000, 0 0 6px #ffd98a, 0 0 18px #e5484d',
+    sparkColors: [
+      [4.0, 2.9, 1.2],
+      [3.9, 1.4, 1.3],
+      [4.2, 3.8, 2.8],
+    ],
+  },
   pinkGold: {
     id: 'pinkGold',
     name: '粉金星河',
@@ -115,7 +142,7 @@ export const THEMES = {
   },
 };
 
-export const THEME_ORDER = ['classicEmerald', 'pinkGold', 'auroraIce', 'violetNebula'];
+export const THEME_ORDER = ['newYearGold', 'classicEmerald', 'pinkGold', 'auroraIce', 'violetNebula'];
 
 export const QUALITY_PRESETS = {
   low: {
