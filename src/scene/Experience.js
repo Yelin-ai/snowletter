@@ -117,7 +117,7 @@ export class Experience {
 
     this.autoQuality = true;
     this.quality = 'medium';
-    this.themeId = 'classicEmerald';
+    this.themeId = 'newYearGold';
     this.targetTheme = THEMES[this.themeId];
 
     this.lerpState = {
